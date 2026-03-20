@@ -1,0 +1,47 @@
+# ── Secrets & credentials ─────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+secrets.yaml
+secrets.json
+credentials.json
+config.local.yaml       # local overrides — never push
+*_key.txt
+*_token.txt
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+venv_robotics/
+venv_security/
+.venv/
+env/
+
+# ── Testing & coverage ────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── IDE / OS ──────────────────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+
+# ── Logs & outputs ────────────────────────────────────────────────────────────
+*.log
+logs/
+output/
+results/

@@ -1,0 +1,13 @@
+# python-utils — shared library dependencies
+# Install: pip install -r requirements.txt
+
+# Logging
+rich>=13.0.0
+
+# Config
+PyYAML>=6.0
+
+# MQTT
+paho-mqtt>=1.6.1
+
+# (cli.py uses stdlib argparse only — no extra deps)
